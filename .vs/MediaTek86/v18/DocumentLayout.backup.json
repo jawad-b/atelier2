@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\mediatek86.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\mediatek86.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\dal\\accesdonnees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\dal\\accesdonnees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\connexion\\connexionbdd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\connexion\\connexionbdd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\modele\\absence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\modele\\absence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\mediatek86\\vue\\frmmediatek86.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\vue\\frmmediatek86.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\mediatek86\\vue\\frmauthentification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\vue\\frmauthentification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\vue\\frmauthentification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\vue\\frmauthentification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\mediatek86\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|c:\\users\\jaw\\desktop\\nouveau dossier (19)\\github\\mediatek86\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{4B2C89A1-3F7E-41A5-9D2B-8C4E7F1A6B3D}|MediaTek86\\MediaTek86.csproj|solutionrelative:mediatek86\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConnexionBdd.cs",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\connexion\\ConnexionBdd.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\connexion\\ConnexionBdd.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\connexion\\ConnexionBdd.cs",
+              "RelativeToolTip": "MediaTek86\\connexion\\ConnexionBdd.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:56:51.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Program.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\Program.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Program.cs",
+              "RelativeToolTip": "MediaTek86\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:56:23.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccesDonnees.cs",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\dal\\AccesDonnees.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\dal\\AccesDonnees.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\dal\\AccesDonnees.cs",
+              "RelativeToolTip": "MediaTek86\\dal\\AccesDonnees.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:51:25.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Absence.cs",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\modele\\Absence.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\modele\\Absence.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\modele\\Absence.cs",
+              "RelativeToolTip": "MediaTek86\\modele\\Absence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:51:24.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmAuthentification.cs",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\vue\\FrmAuthentification.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\vue\\FrmAuthentification.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\vue\\FrmAuthentification.cs",
+              "RelativeToolTip": "MediaTek86\\vue\\FrmAuthentification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:50:25.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmMediaTek86.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\vue\\FrmMediaTek86.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\vue\\FrmMediaTek86.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\vue\\FrmMediaTek86.cs [Conception]",
+              "RelativeToolTip": "MediaTek86\\vue\\FrmMediaTek86.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:49:08.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmAuthentification.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\vue\\FrmAuthentification.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\vue\\FrmAuthentification.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\vue\\FrmAuthentification.cs [Conception]",
+              "RelativeToolTip": "MediaTek86\\vue\\FrmAuthentification.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:49:08.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.Designer.cs",
+              "RelativeToolTip": "MediaTek86\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:49:03.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MediaTek86.csproj",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\MediaTek86.csproj",
+              "RelativeDocumentMoniker": "MediaTek86\\MediaTek86.csproj",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\MediaTek86.csproj",
+              "RelativeToolTip": "MediaTek86\\MediaTek86.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-29T17:48:21.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\Form1.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.cs",
+              "RelativeToolTip": "MediaTek86\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:49:04.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.resx",
+              "RelativeDocumentMoniker": "MediaTek86\\Form1.resx",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.resx",
+              "RelativeToolTip": "MediaTek86\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-29T17:49:02.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.cs",
+              "RelativeDocumentMoniker": "MediaTek86\\Form1.cs",
+              "ToolTip": "C:\\Users\\Jaw\\Desktop\\Nouveau dossier (19)\\github\\MediaTek86\\Form1.cs [Conception]",
+              "RelativeToolTip": "MediaTek86\\Form1.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:48:28.745Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
